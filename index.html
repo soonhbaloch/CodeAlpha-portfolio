@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soonh Baloch | IT Student Portfolio</title>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: #0f172a;
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li { margin: 0 15px; }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: #f97316; }
+
+        /* Hero Section with Laptop Background */
+        #home {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                        url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1351&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        #home h1 { font-size: 3.5rem; margin-bottom: 10px; color: #f97316; }
+        #home p { font-size: 1.3rem; margin-bottom: 25px; }
+
+        .btn {
+            background: #f97316;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: #ea580c; transform: scale(1.05); }
+
+        /* Sections Styling */
+        section {
+            padding: 100px 20px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #0f172a;
+            border-bottom: 4px solid #f97316;
+            display: inline-block;
+        }
+
+        /* About & Skills */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .skill-box {
+            background: #fff;
+            padding: 12px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            font-weight: bold;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+            text-align: left;
+            border-left: 8px solid #f97316;
+            margin-bottom: 30px;
+        }
+
+        .project-card h3 { color: #0f172a; margin-bottom: 10px; }
+
+        /* Contact Section */
+        .contact-box {
+            background: #1e293b;
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+        }
+
+        .contact-link {
+            color: #f97316;
+            text-decoration: none;
+            font-size: 1.4rem;
+            display: block;
+            margin: 15px 0;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-link:hover { color: white; transform: scale(1.02); }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            #home h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><h3>Soonh Baloch</h3></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <h1>Soonh Baloch</h1>
+        <p>IT Student (4th Semester) | Frontend Intern at CodeAlpha</p>
+        <a href="#contact" class="btn">Get In Touch</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am Soonh Baloch, currently studying in my 4th Semester of IT. I am passionate about web development and currently enhancing my skills through the CodeAlpha Internship program.</p>
+        
+        <div class="skills-container">
+            <div class="skill-box">HTML5</div>
+            <div class="skill-box">CSS3</div>
+            <div class="skill-box)JavaScript</div>
+            <div class="skill-box">Responsive Design</div>
+            <div class="skill-box">GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Internship Tasks</h2>
+        
+        <div class="project-card">
+            <h3>Task 2: Web Calculator</h3>
+            <p>Built a functional calculator with a modern UI using HTML, CSS, and JavaScript.</p>
+            <a href="https://github.com/soonhbaloch" target="_blank" style="color: #f97316; font-weight: bold; text-decoration: none;">View Code on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Task 3: Personal Portfolio</h3>
+            <p>Designed and developed this responsive portfolio website to showcase my profile and internship progress[cite: 1].</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>Feel free to reach out to me:</p>
+            <!-- Email Press to Open -->
+            <a href="mailto:soonhb643@gmail.com" class="contact-link">📧 soonhb643@gmail.com[cite: 1]</a>
+            <!-- GitHub Link -->
+            <a href="https://github.com/soonhbaloch" target="_blank" class="contact-link">💻 GitHub: soonhbaloch[cite: 1]</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Soonh Baloch | CodeAlpha Frontend Internship[cite: 1]</p>
+    </footer>
+
+</body>
+</html>
